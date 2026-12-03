@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at_utc": "2026-12-03T03:14:08Z",
+    "generated_at_utc": "2026-12-03T17:35:50Z",
     "past_hours": 24,
     "resolution": "1h",
     "source": "simulated_demo"
@@ -152,6 +152,76 @@
           "time": "2026-12-03T03:00:00Z",
           "hs_port_obs": 0.205,
           "sea_level_obs": -0.323
+        },
+        {
+          "time": "2026-12-03T04:00:00Z",
+          "hs_port_obs": 0.216,
+          "sea_level_obs": -0.331
+        },
+        {
+          "time": "2026-12-03T05:00:00Z",
+          "hs_port_obs": 0.226,
+          "sea_level_obs": -0.221
+        },
+        {
+          "time": "2026-12-03T06:00:00Z",
+          "hs_port_obs": 0.223,
+          "sea_level_obs": -0.061
+        },
+        {
+          "time": "2026-12-03T07:00:00Z",
+          "hs_port_obs": 0.221,
+          "sea_level_obs": 0.115
+        },
+        {
+          "time": "2026-12-03T08:00:00Z",
+          "hs_port_obs": 0.222,
+          "sea_level_obs": 0.288
+        },
+        {
+          "time": "2026-12-03T09:00:00Z",
+          "hs_port_obs": 0.205,
+          "sea_level_obs": 0.363
+        },
+        {
+          "time": "2026-12-03T10:00:00Z",
+          "hs_port_obs": 0.196,
+          "sea_level_obs": 0.358
+        },
+        {
+          "time": "2026-12-03T11:00:00Z",
+          "hs_port_obs": 0.185,
+          "sea_level_obs": 0.224
+        },
+        {
+          "time": "2026-12-03T12:00:00Z",
+          "hs_port_obs": 0.169,
+          "sea_level_obs": 0.039
+        },
+        {
+          "time": "2026-12-03T13:00:00Z",
+          "hs_port_obs": 0.157,
+          "sea_level_obs": -0.165
+        },
+        {
+          "time": "2026-12-03T14:00:00Z",
+          "hs_port_obs": 0.149,
+          "sea_level_obs": -0.372
+        },
+        {
+          "time": "2026-12-03T15:00:00Z",
+          "hs_port_obs": 0.144,
+          "sea_level_obs": -0.479
+        },
+        {
+          "time": "2026-12-03T16:00:00Z",
+          "hs_port_obs": 0.144,
+          "sea_level_obs": -0.508
+        },
+        {
+          "time": "2026-12-03T17:00:00Z",
+          "hs_port_obs": 0.14,
+          "sea_level_obs": -0.41
         }
       ]
     }
