@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at_utc": "2026-12-10T06:04:17Z",
+    "generated_at_utc": "2026-12-10T19:05:11Z",
     "past_hours": 24,
     "resolution": "1h",
     "source": "simulated_demo"
@@ -167,6 +167,71 @@
           "time": "2026-12-10T06:00:00Z",
           "hs_port_obs": 0.148,
           "sea_level_obs": 0.064
+        },
+        {
+          "time": "2026-12-10T07:00:00Z",
+          "hs_port_obs": 0.15,
+          "sea_level_obs": -0.177
+        },
+        {
+          "time": "2026-12-10T08:00:00Z",
+          "hs_port_obs": 0.158,
+          "sea_level_obs": -0.347
+        },
+        {
+          "time": "2026-12-10T09:00:00Z",
+          "hs_port_obs": 0.149,
+          "sea_level_obs": -0.457
+        },
+        {
+          "time": "2026-12-10T10:00:00Z",
+          "hs_port_obs": 0.149,
+          "sea_level_obs": -0.441
+        },
+        {
+          "time": "2026-12-10T11:00:00Z",
+          "hs_port_obs": 0.146,
+          "sea_level_obs": -0.354
+        },
+        {
+          "time": "2026-12-10T12:00:00Z",
+          "hs_port_obs": 0.137,
+          "sea_level_obs": -0.174
+        },
+        {
+          "time": "2026-12-10T13:00:00Z",
+          "hs_port_obs": 0.132,
+          "sea_level_obs": 0.042
+        },
+        {
+          "time": "2026-12-10T14:00:00Z",
+          "hs_port_obs": 0.129,
+          "sea_level_obs": 0.202
+        },
+        {
+          "time": "2026-12-10T15:00:00Z",
+          "hs_port_obs": 0.128,
+          "sea_level_obs": 0.318
+        },
+        {
+          "time": "2026-12-10T16:00:00Z",
+          "hs_port_obs": 0.132,
+          "sea_level_obs": 0.313
+        },
+        {
+          "time": "2026-12-10T17:00:00Z",
+          "hs_port_obs": 0.134,
+          "sea_level_obs": 0.229
+        },
+        {
+          "time": "2026-12-10T18:00:00Z",
+          "hs_port_obs": 0.143,
+          "sea_level_obs": 0.068
+        },
+        {
+          "time": "2026-12-10T19:00:00Z",
+          "hs_port_obs": 0.152,
+          "sea_level_obs": -0.1
         }
       ]
     }
