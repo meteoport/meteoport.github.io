@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at_utc": "2026-12-16T14:56:59Z",
+    "generated_at_utc": "2026-12-16T22:51:21Z",
     "past_hours": 24,
     "resolution": "1h",
     "source": "simulated_demo"
@@ -207,6 +207,46 @@
           "time": "2026-12-16T14:00:00Z",
           "hs_port_obs": 0.141,
           "sea_level_obs": -0.526
+        },
+        {
+          "time": "2026-12-16T15:00:00Z",
+          "hs_port_obs": 0.148,
+          "sea_level_obs": -0.483
+        },
+        {
+          "time": "2026-12-16T16:00:00Z",
+          "hs_port_obs": 0.157,
+          "sea_level_obs": -0.361
+        },
+        {
+          "time": "2026-12-16T17:00:00Z",
+          "hs_port_obs": 0.157,
+          "sea_level_obs": -0.148
+        },
+        {
+          "time": "2026-12-16T18:00:00Z",
+          "hs_port_obs": 0.159,
+          "sea_level_obs": 0.081
+        },
+        {
+          "time": "2026-12-16T19:00:00Z",
+          "hs_port_obs": 0.155,
+          "sea_level_obs": 0.302
+        },
+        {
+          "time": "2026-12-16T20:00:00Z",
+          "hs_port_obs": 0.146,
+          "sea_level_obs": 0.419
+        },
+        {
+          "time": "2026-12-16T21:00:00Z",
+          "hs_port_obs": 0.142,
+          "sea_level_obs": 0.45
+        },
+        {
+          "time": "2026-12-16T22:00:00Z",
+          "hs_port_obs": 0.138,
+          "sea_level_obs": 0.365
         }
       ]
     }
